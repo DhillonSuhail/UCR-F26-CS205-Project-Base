@@ -1,0 +1,165 @@
+{
+  "moodEntries": [
+    {
+      "id": "demo-mood-1",
+      "mood": 3,
+      "timestamp": "2026-11-18T08:15:00.000Z",
+      "time": "8:15 AM",
+      "date": "2026-11-18"
+    },
+    {
+      "id": "demo-mood-2",
+      "mood": 4,
+      "timestamp": "2026-11-20T08:30:00.000Z",
+      "time": "8:30 AM",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "demo-mood-3",
+      "mood": 2,
+      "timestamp": "2026-11-22T09:00:00.000Z",
+      "time": "9:00 AM",
+      "date": "2026-11-22"
+    },
+    {
+      "id": "demo-mood-4",
+      "mood": 3,
+      "timestamp": "2026-11-25T08:00:00.000Z",
+      "time": "8:00 AM",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "demo-mood-5",
+      "mood": 5,
+      "timestamp": "2026-11-28T09:15:00.000Z",
+      "time": "9:15 AM",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "demo-mood-6",
+      "mood": 4,
+      "timestamp": "2026-12-01T08:20:00.000Z",
+      "time": "8:20 AM",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "demo-mood-7",
+      "mood": 3,
+      "timestamp": "2026-12-03T08:45:00.000Z",
+      "time": "8:45 AM",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "demo-mood-8",
+      "mood": 4,
+      "timestamp": "2026-12-05T08:10:00.000Z",
+      "time": "8:10 AM",
+      "date": "2026-12-05"
+    }
+  ],
+  "sleepEntries": [
+    {
+      "id": "demo-sleep-1",
+      "date": "2026-11-22",
+      "hours": 6.5,
+      "quality": 2,
+      "bedtime": "23:45",
+      "wakeTime": "06:15"
+    },
+    {
+      "id": "demo-sleep-2",
+      "date": "2026-11-28",
+      "hours": 8,
+      "quality": 5,
+      "bedtime": "22:30",
+      "wakeTime": "06:30"
+    },
+    {
+      "id": "demo-sleep-3",
+      "date": "2026-12-05",
+      "hours": 7.5,
+      "quality": 4,
+      "bedtime": "23:00",
+      "wakeTime": "06:30"
+    }
+  ],
+  "waterEntries": [
+    {
+      "id": "demo-water-1",
+      "date": "2026-11-22",
+      "amountMl": 1250
+    },
+    {
+      "id": "demo-water-2",
+      "date": "2026-11-28",
+      "amountMl": 2100
+    },
+    {
+      "id": "demo-water-3",
+      "date": "2026-12-05",
+      "amountMl": 1750
+    }
+  ],
+  "exerciseEntries": [
+    {
+      "id": "demo-exercise-1",
+      "date": "2026-11-20",
+      "activity": "Neighborhood walk",
+      "durationMinutes": 30,
+      "caloriesBurned": 140
+    },
+    {
+      "id": "demo-exercise-2",
+      "date": "2026-11-28",
+      "activity": "Easy cycling",
+      "durationMinutes": 45,
+      "caloriesBurned": 260
+    }
+  ],
+  "mealEntries": [
+    {
+      "id": "demo-meal-1",
+      "date": "2026-12-01",
+      "mealType": "lunch",
+      "description": "Vegetable and hummus wrap",
+      "calories": 430
+    },
+    {
+      "id": "demo-meal-2",
+      "date": "2026-12-05",
+      "mealType": "breakfast",
+      "description": "Oatmeal with berries",
+      "calories": 350
+    }
+  ],
+  "medicationEntries": [
+    {
+      "id": "demo-medication-1",
+      "date": "2026-12-05",
+      "name": "Demo daily vitamin",
+      "dose": "1 tablet",
+      "scheduledTime": "09:00",
+      "taken": true,
+      "reminderEnabled": false
+    }
+  ],
+  "journalEntries": [
+    {
+      "id": "demo-journal-1",
+      "date": "2026-12-05",
+      "text": "A steady start to the day. Taking a short walk helped me feel more focused.",
+      "moodEntryId": "demo-mood-8"
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "customThemes": [],
+    "onboardingComplete": true,
+    "notificationsEnabled": false,
+    "goals": {
+      "waterMl": 2000,
+      "sleepHours": 8,
+      "exerciseMinutes": 30
+    }
+  }
+}
