@@ -214,7 +214,7 @@ export default function FileManager() {
       setMessage('Choose a JSON file or paste valid JSON first.')
       return
     }
-    if (totalEntries && !window.confirm('Importing replaces all current entries and goals. Continue?')) return
+    if (!window.confirm('Importing replaces all current entries, preferences, and goals. Continue?')) return
     const success = importData(json) ||
       await importEncryptedData(json, backupPassphrase)
     if (success) {
@@ -240,7 +240,8 @@ export default function FileManager() {
         setIsError(false)
         setMessage('Backup loaded. Select Import backup to restore it.')
       }
-    } catch {
+    } catch (error) {
+      console.error('Error reading backup file:', error)
       setIsError(true)
       setMessage('The selected file could not be read.')
     } finally {

@@ -496,7 +496,9 @@ function JournalTracker() {
     setMoodEntryId('')
   }
 
-  const moods = [...moodEntries].sort((a, b) => b.id - a.id).slice(0, 20)
+  const moods = [...moodEntries]
+    .sort((a, b) => Date.parse(b.timestamp) - Date.parse(a.timestamp))
+    .slice(0, 20)
   return (
     <Panel title="Journal">
       <form onSubmit={submit} className="space-y-3">

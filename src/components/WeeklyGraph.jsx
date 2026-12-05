@@ -17,15 +17,14 @@ function WeeklyGraph() {
       const dayName = date.toLocaleDateString('en-US', { weekday: 'short' })
 
       const dayMoods = moodEntries.filter(entry => getEntryDateKey(entry) === dateStr)
-      const avgMood =
-        dayMoods.length === 0
-          ? 0
-          : dayMoods.reduce((sum, entry) => sum + entry.mood, 0) / dayMoods.length
+      const avgMood = dayMoods.length
+        ? dayMoods.reduce((sum, entry) => sum + entry.mood, 0) / dayMoods.length
+        : null
 
       days.push({
         day: dayName,
         date: formatDateKey(dateStr),
-        averageMood: Number(avgMood.toFixed(2)),
+        averageMood: avgMood == null ? null : Number(avgMood.toFixed(2)),
       })
     }
 
@@ -39,7 +38,7 @@ function WeeklyGraph() {
         <BarChart data={weeklyData}>
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis dataKey="day" />
-          <YAxis domain={[0, 5]} ticks={[0, 1, 2, 3, 4, 5]} />
+          <YAxis domain={[1, 5]} ticks={[1, 2, 3, 4, 5]} />
           <Tooltip />
           <Bar dataKey="averageMood" fill="#6366f1" name="Average Mood (1–5)" />
         </BarChart>

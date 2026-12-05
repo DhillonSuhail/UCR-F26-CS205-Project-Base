@@ -40,7 +40,7 @@ This repository now contains a local-first wellness journal. In addition to mood
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
+- Node.js (v22.12 or higher)
 - npm or yarn
 - An AI coding agent (see [AI Coding Agents](#ai-coding-agents-free-for-students))
 
@@ -76,14 +76,14 @@ The built files will be in the `dist` directory.
 
 The app is a **local-first wellness journal** with the following features:
 
-- **Wellness trackers** - Log mood, sleep duration, quality, optional bedtime/wake time, water, exercise, meals, medications, and journal notes
+- **Wellness trackers** - Log mood, sleep duration, quality, optional bedtime/wake time, water, exercise, meals, medications, and journal notes; use Pomodoro focus/break and guided breathing timers
 - **Goals and reminders** - Set personal sleep, water, and exercise goals; opt into browser medication reminders while the app is open
 - **Insights** - View mood trends over 7, 30, 90, or 365 days, current logging streak, calendar heatmap, and same-day mood/sleep or mood/water correlations
 - **History** - Search, filter, and delete entries across trackers
-- **Accessibility and preferences** - Responsive layouts, keyboard-operable controls, onboarding, and light, dark, forest, or sunset themes
+- **Accessibility and preferences** - Responsive layouts, keyboard-operable controls, onboarding, light/dark presets, and user-created color themes
 - **Data portability** - Import and export validated JSON backups, optionally share a user-generated aggregate mood summary, and keep legacy mood-only backups supported
 - **Privacy controls** - Keep data in browser storage, optionally encrypt stored data and backups with a passphrase, and clear local data
-- **Local persistence** - Browser localStorage only; no account, cloud database, or multi-device sync
+- **Local persistence** - Browser localStorage with optional local JSON file auto-save; no account, cloud database, or multi-device sync
 
 ### Tech Stack
 
@@ -117,7 +117,7 @@ src/
 │   ├── HistoryView.jsx           # Searchable cross-tracker history
 │   ├── TodayOverview.jsx        # Daily goal progress
 │   ├── WeeklyGraph.jsx           # Seven-day mood chart
-│   └── WellnessTrackers.jsx      # Sleep, water, exercise, meals, medication, journal
+│   └── WellnessTrackers.jsx      # Timers, sleep, water, exercise, meals, medication, journal
 ├── context/HealthDataContext.jsx # Local data, persistence, encryption
 ├── utils/
 │   ├── encryption.js             # Web Crypto encryption helpers

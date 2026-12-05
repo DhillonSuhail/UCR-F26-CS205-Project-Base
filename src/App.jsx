@@ -160,7 +160,9 @@ function WellnessApp() {
               </div>
             </div>
           )}
-          {activeTab === 'trackers' && <WellnessTrackers />}
+          <div hidden={activeTab !== 'trackers'}>
+            <WellnessTrackers />
+          </div>
           {activeTab === 'insights' && <AnalyticsView />}
           {activeTab === 'history' && <HistoryView />}
           {activeTab === 'data' && <FileManager />}
